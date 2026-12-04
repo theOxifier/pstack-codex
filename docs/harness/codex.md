@@ -94,6 +94,9 @@ Preserve confirmed native Codex choices on migration.
 | Cursor's `mcps/` discovery directory | Discover the connectors and read tools actually available in this session. |
 | Pstack GitHub file URLs | Prefer the corresponding `<pstack>/<path>` when present. Keep source URLs for attribution or links to the user. |
 
+When using `/no-prose` in Codex, include project `.agents/skills/` in the inventory alongside
+any Cursor rules and skills in the caller's scope.
+
 Relative references in a skill, playbook, or agent file resolve from that file's directory.
 Keep the complete plugin together: copying isolated skill folders omits shared adapters and
 other workflows. The native portable manifest already discovers the canonical `skills/` tree.
