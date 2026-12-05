@@ -1,0 +1,13 @@
+{
+  "name": "pstack-fork",
+  "description": "Install Pstack from this checkout.",
+  "owner": {
+    "name": "theOxifier"
+  },
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./"
+    }
+  ]
+}
