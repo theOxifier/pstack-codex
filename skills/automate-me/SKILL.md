@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Automate me
 
-In Codex, read [the Codex adapter](../../docs/harness/codex.md) once per session before following this skill. It translates the Cursor names below; keep the Pstack workflow unchanged.
+Read [the harness guide](../../docs/harness/portable.md) once per session before following this skill. It maps the workflow to the tools available in your current harness.
 
 A guided flow for turning the user's working conventions into a skill agents will follow. The output is one `-mode` skill tailored to them (e.g. `jay-mode`, `priya-mode`).
 

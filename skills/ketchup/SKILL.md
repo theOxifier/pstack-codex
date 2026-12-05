@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Ketchup
 
-In Codex, read [the Codex adapter](../../docs/harness/codex.md) once per session before following this skill. It translates the Cursor names below; keep the Pstack workflow unchanged.
+Read [the harness guide](../../docs/harness/portable.md) once per session before following this skill. It maps the workflow to the tools available in your current harness.
 
 Catch the user up on what changed in this chat since the last message they wrote before `/ketchup`, and help them understand each change, not only where it stands. Then lay out every call waiting on them so they can make it from your reply alone. Notifications and subagent results are not their messages. Assume the user remembers their last message and nothing after it.
 

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Prove It Works
 
-In Codex, read [the Codex adapter](../../docs/harness/codex.md) once per session before following this skill. It translates the Cursor names below; keep the Pstack workflow unchanged.
+Read [the harness guide](../../docs/harness/portable.md) once per session before following this skill. It maps the workflow to the tools available in your current harness.
 
 Verify every output by checking the real thing directly: run the feature, read the actual value, inspect the diff. Proxies (file mtimes, self-reports, cached output, "it compiles") do not count. When a check fails, suspect the observation method before the system.
 

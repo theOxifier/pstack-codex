@@ -47,11 +47,10 @@ the current Codex tool schema or an authorized native model listing confirms are
 Cursor default, inherit the parent and disclose the loss of model-family diversity. Preserve
 panel entry counts: two inherited entries still mean two independent candidates. Do not call
 same-family candidates different families. Follow arena's existing skip-and-report path when
-no cross-family judge can run. Drop unsupported speed settings and say so. The pinned `model` in
-`agents/poteto-agent.md` is Cursor metadata: resolve and pass a supported native model and effort
-explicitly for that role, never the Cursor slug. For `inherit-parent` or `auto`, use a general
-execution-capable agent and omit the model override so the pin cannot override inheritance. Apply
-the same role resolution to Project workers. Preserve the upstream ceiling of `xhigh` for explicit
+no cross-family judge can run. Drop unsupported speed settings and say so. Resolve and pass a
+supported native model and effort for each configured role or workflow default. For
+`inherit-parent` or `auto`, use a general execution-capable agent and omit the model override.
+Apply the same role resolution to Project workers. Preserve the upstream ceiling of `xhigh` for explicit
 effort choices; never translate it to `max` or a higher native level. Keep the upstream Fable
 exception and other-vendor review rules; report when the available Codex models cannot supply the
 required vendor.

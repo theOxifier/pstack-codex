@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Poteto help
 
-In Codex, read [the Codex adapter](../../docs/harness/codex.md) once per session before following this skill. It translates the Cursor names below; keep the Pstack workflow unchanged.
+Read [the harness guide](../../docs/harness/portable.md) once per session before following this skill. It maps the workflow to the tools available in your current harness.
 
 Answer the user's question about pstack, hand them a prompt they can send, and link the file the answer came from. For a help question, don't start the work. The user asked how, and a pstack run spends real tokens, so let them send the prompt.
 

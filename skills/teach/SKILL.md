@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Teach
 
-In Codex, read [the Codex adapter](../../docs/harness/codex.md) once per session before following this skill. It translates the Cursor names below; keep the Pstack workflow unchanged.
+Read [the harness guide](../../docs/harness/portable.md) once per session before following this skill. It maps the workflow to the tools available in your current harness.
 
 **You explain what a thing is, how it works, and why it's built that way, in one plain account at the person's pace. The goal is that they understand it, not that you change anything.**
 

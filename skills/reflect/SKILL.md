@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Reflect
 
-In Codex, read [the Codex adapter](../../docs/harness/codex.md) once per session before following this skill. It translates the Cursor names below; keep the Pstack workflow unchanged.
+Read [the harness guide](../../docs/harness/portable.md) once per session before following this skill. It maps the workflow to the tools available in your current harness.
 
 Mine this conversation for durable learnings and route each to an edit on an existing skill.
 

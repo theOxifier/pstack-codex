@@ -14,16 +14,23 @@ fork it. improve it. make it yours. PRs are welcome!
 
 ## install
 
-### codex
+### this fork
 
-this branch adapts the complete pstack plugin in place. install this repository as a whole
-local plugin through Codex's plugin workflow; the root `plugin.json` discovers every skill
-under `skills/`, including `poteto-mode`. checking out this repo does not install anything.
-read [the Codex adapter](./docs/harness/codex.md) for host translations and
-[compatibility.md](./compatibility.md) for the change boundary and upstream update workflow.
-the pinned source revisions are in [upstream.json](./upstream.json).
+install the same checkout in each client you use. run these commands from the repository root.
 
-### cursor and claude code
+| client | opt-in install |
+| --- | --- |
+| Codex | `codex plugin marketplace add "$PWD"`, then `codex plugin add pstack@pstack-fork` |
+| Claude Code | `claude plugin marketplace add "$PWD"`, then `claude plugin install pstack@pstack-fork` |
+| Antigravity CLI | `agy plugin install "$PWD"` |
+| Grok Build | `grok plugin install "$PWD"` |
+| Cursor | [register the checkout as a local plugin](https://cursor.com/docs/plugins) under `~/.cursor/plugins/local/pstack` |
+
+the [harness guide](./docs/harness/portable.md) maps host tools at runtime. keep the entire
+checkout so playbooks and shared references are available. see [compatibility.md](./compatibility.md)
+for the fork's compatibility changes and [upstream.json](./upstream.json) for the extracted source.
+
+### upstream Cursor and Claude Code installs
 
 ```bash
 /add-plugin pstack
@@ -40,7 +47,7 @@ claude code leaves auto-update off for third-party marketplaces, so pstack stays
 
 claude code prefixes plugin commands and agents, so `/poteto-mode` is `/pstack:poteto-mode`. the [claude code adapter](./docs/harness/claude-code.md) maps every other cursor name. in claude code, `/pstack:setup-pstack` writes your model choices to `~/.claude/rules/pstack-models.md`, and a step that needs a cursor-only feature, such as bugbot or automations, is skipped with a one-line note.
 
-claude code installs a generated copy of pstack, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root. after you change pstack, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copy is out of date.
+the upstream Claude Code marketplace uses its generated package in [`cursor/plugins/harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack).
 
 ## get started
 
